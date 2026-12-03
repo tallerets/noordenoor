@@ -1,290 +1,268 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hola soc la Noor</title>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;700&family=Futura:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'EB Garamond', 'Georgia Pro', Georgia, serif;
-            line-height: 1.6;
-            color: #333;
-        }
-
-        header {
-            background-color: #8b7355;
-            padding: 20px 0;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        nav {
-            max-width: 100%;
-            margin: 0 auto;
-            display: flex;
-            justify-content: flex-end;
-            gap: 40px;
-            padding: 0 60px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-size: 16px;
-            font-family: 'Futura', sans-serif;
-            transition: opacity 0.3s;
-            font-weight: 400;
-            letter-spacing: 0.5px;
-        }
-
-        nav a:hover {
-            opacity: 0.8;
-        }
-
-        .hero-image {
-            width: 100%;
-            height: 400px;
-            object-fit: cover;
-            display: block;
-        }
-
-        .container {
-            max-width: 100%;
-            margin: 0 auto;
-            padding: 0;
-        }
-
-        h1 {
-            font-family: 'Futura', sans-serif;
-            font-size: 64px;
-            text-align: center;
-            margin: 80px 0 40px 0;
-            color: #333;
-            font-weight: 400;
-            letter-spacing: 2px;
-        }
-
-        .images-gallery {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 30px;
-            max-width: 1200px;
-            margin: 40px auto;
-            padding: 0 60px;
-        }
-
-        .gallery-image {
-            width: 100%;
-            height: 280px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-
-        .hero-subtitle {
-            font-family: 'Futura', sans-serif;
-            font-size: 24px;
-            text-align: center;
-            color: #555;
-            margin: 80px 60px 120px 60px;
-            line-height: 1.6;
-            font-weight: 400;
-            letter-spacing: 0.5px;
-        }
-
-        .contact-section {
-            background-color: #f5f1eb;
-            padding: 60px;
-            margin: 0;
-        }
-
-        .contact-title {
-            font-family: 'Futura', sans-serif;
-            font-size: 48px;
-            margin-bottom: 60px;
-            text-align: center;
-            color: #333;
-            font-weight: 400;
-            letter-spacing: 1px;
-        }
-
-        .contact-info {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 60px;
-            max-width: 1200px;
-            margin: 0 auto 40px;
-        }
-
-        .contact-item {
-            text-align: center;
-        }
-
-        .contact-label {
-            font-family: 'Futura', sans-serif;
-            font-weight: 700;
-            font-size: 14px;
-            color: #8b7355;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .contact-value {
-            font-size: 18px;
-            color: #333;
-            word-break: break-all;
-            font-family: 'EB Garamond', 'Georgia Pro', Georgia, serif;
-        }
-
-        .contact-value a {
-            color: #4a90e2;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .contact-value a:hover {
-            color: #8b7355;
-        }
-
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            margin-top: 40px;
-        }
-
-        .social-links a {
-            color: white;
-            background-color: #8b7355;
-            padding: 12px 24px;
-            border-radius: 5px;
-            text-decoration: none;
-            font-family: 'Futura', sans-serif;
-            transition: background-color 0.3s;
-            font-size: 14px;
-            font-weight: 400;
-            letter-spacing: 0.5px;
-        }
-
-        .social-links a:hover {
-            background-color: #6a5444;
-        }
-
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            font-size: 14px;
-        }
-
-        @media (max-width: 768px) {
-            nav {
-                flex-direction: column;
-                gap: 15px;
-                padding: 0 20px;
-            }
-
-            h1 {
-                font-size: 40px;
-                margin: 40px 0 20px 0;
-            }
-
-            .hero-subtitle {
-                font-size: 18px;
-                margin: 40px 20px 60px 20px;
-            }
-
-            .images-gallery {
-                grid-template-columns: 1fr;
-                padding: 0 20px;
-                margin: 20px auto;
-            }
-
-            .contact-info {
-                grid-template-columns: 1fr;
-                gap: 30px;
-                padding: 0 20px;
-            }
-
-            .contact-section {
-                padding: 40px 20px;
-            }
-
-            .contact-title {
-                font-size: 32px;
-                margin-bottom: 40px;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>noor.cat · Noor, docent, facilitadora i il·lustradora</title>
+<meta name="description" content="Sóc la Noor: docent, facilitadora i gestora de projectes creatius, culturals i formatius a Barcelona. Fundadora de Tallerets.">
+<link rel="icon" href="img/favicon.png">
+<meta property="og:title" content="noor.cat">
+<meta property="og:description" content="Docent, facilitadora i il·lustradora a Barcelona.">
+<meta property="og:image" content="img/retrat.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;family=Jost:wght@300;400&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+.bg{position:absolute;inset:0;background:url(img/mantell.jpg) center/cover no-repeat;opacity:.7;transform:scale(1.15)}
+.nc,.nc *{cursor:url(img/cursor-llapis.png) 1 30,auto!important}
+a{color:#0a3480}a:hover{color:#5a3a1c}
+.mi{display:flex;align-items:center;gap:10px;width:100%;padding:3px 12px 3px 6px;border:0;background:none;font:12px Tahoma,Verdana,sans-serif;color:#000;text-align:left;text-decoration:none}
+.mi:hover,.mi:focus-visible{background:#000080;color:#fff;outline:none}
+.mi img{image-rendering:pixelated}
+.ic{position:absolute;background:none;border:0;padding:2px;cursor:pointer;font-family:Tahoma,Verdana,'MS Sans Serif',sans-serif;font-size:11px;color:#fff;display:flex;flex-direction:column;align-items:center;gap:3px;width:92px;text-align:center;text-decoration:none}
+.ic img{image-rendering:pixelated}
+.ic .lb{background:#008080;padding:1px 3px;border:1px dotted transparent;color:#fff}
+.ic:hover .lb,.ic:focus-visible .lb{background:#000080;border-color:#ffff80}
+.ic:focus-visible{outline:none}
+.wb h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:44px;line-height:1;margin:0 0 16px;color:#5a3a1c}
+.wb h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:28px;line-height:1.05;margin:24px 0 8px;color:#0a3480}
+.wb p{margin:0 0 12px}
+.wb ul{margin:0 0 12px;padding-left:18px}
+@media (max-width:600px){
+.icons{display:grid!important;inset:auto!important;grid-template-columns:repeat(3,92px);gap:8px;left:8px!important;top:12px!important}
+.ic{position:static!important}
+.deco{display:none!important}
+.win{margin-left:0!important;left:8px!important;right:8px!important;width:auto!important;top:220px!important}
+}
+</style>
+<style>
+:root{--up:inset -1px -1px #0a0a0a, inset 1px 1px #ffffff, inset -2px -2px #808080;--down:inset 1px 1px #0a0a0a, inset -1px -1px #ffffff, inset 2px 2px #808080}
+[hidden]{display:none!important}
+</style>
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="index.html">hola soc la noor</a>
-            <a href="que-faig.html">Que faig ?</a>
-            <a href="qui-soc.html">qui soc</a>
-        </nav>
-    </header>
+<div class="nc" style="position: relative; width: 100%; min-height: 100vh; overflow: hidden; background: #ffffff; color: #2a1c0e; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 15px; line-height: 1.5">
 
-    <div class="container">
-        <!-- Hero Image -->
-        <img src="https://via.placeholder.com/1600x400?text=Horizontal+Hero+Image" alt="Noor" class="hero-image">
+<div class="bg" aria-hidden="true"></div>
+<div style="position: relative; min-height: 900px"></div>
 
-        <!-- Main Title -->
-        <h1>Hola, soc la Noor</h1>
 
-        <!-- Gallery Images -->
-        <div class="images-gallery">
-            <img src="https://via.placeholder.com/400x300?text=Image+1" alt="Gallery Image 1" class="gallery-image">
-            <img src="https://via.placeholder.com/400x300?text=Image+2" alt="Gallery Image 2" class="gallery-image">
-        </div>
+<img class="deco" src="img/fotomaton.webp" alt="Tira de fotomaton en blanc i negre de la Noor somrient amb ulleres" style="position: absolute; right: 0; top: 0; height: 100%; width: auto; pointer-events: none; filter: drop-shadow(4px 6px 8px rgba(0,0,0,0.35))">
 
-        <!-- Subtitle -->
-        <h2 class="hero-subtitle">Docent, facilitadora i creadora de projectes creatius i comunitaris</h2>
+<div class="icons" style="position: absolute; inset: 0">
+<button class="ic" type="button" data-open="qui" style="left: 317px; top: 108px; position: absolute"><img src="img/icona-quisoc.png" alt="" width="64" height="64"><span class="lb">qui soc</span></button>
+<button class="ic" type="button" data-open="que" style="left: 22%; top: 36%"><img src="img/icona-quefaig.png" alt="" width="64" height="64"><span class="lb">què faig</span></button>
+<button class="ic" type="button" data-open="proj" style="left: 47%; top: 12%"><img src="img/icona-projectes.png" alt="" width="64" height="64"><span class="lb">projectes</span></button>
+<a class="ic" href="https://tallerets.com" style="left: 564px; top: 161px; position: absolute"><img src="img/icona-tallerets.png" alt="" width="64" height="64"><span class="lb">tallerets</span></a>
+<button class="ic" type="button" data-open="cont" style="left: 608px; top: 470px; position: absolute"><img src="img/icona-contacte.png" alt="" width="64" height="64"><span class="lb">contacte</span></button>
+<button class="ic" type="button" data-open="fotos" style="left: 451px; top: 236px; position: absolute"><img src="img/icona-fotos.png" alt="" width="64" height="64"><span class="lb">fotos</span></button>
+<button class="ic" type="button" data-open="paint" style="left: 472px; top: 413px; position: absolute"><img src="img/icona-dibuix.png" alt="" width="64" height="64"><span class="lb">dibuixa aquí</span></button>
+<button class="ic" type="button" data-open="mail" style="left: 674px; top: 253px; position: absolute"><img src="img/icona-mailclub.png" alt="" width="64" height="64"><span class="lb">mail club</span></button>
+<a class="ic" href="https://www.tallerets.com/botiga" style="left: 220px; top: 520px; position: absolute"><img src="img/icona-botiga.png" alt="" width="64" height="64"><span class="lb">botiga</span></a>
+<button class="ic" type="button" data-open="il" style="left: 120px; top: 400px; position: absolute"><img src="img/icona-illustracions.png" alt="" width="64" height="64"><span class="lb">il·lustracions</span></button>
+</div>
 
-        <!-- Contact Section -->
-        <div class="contact-section">
-            <h2 class="contact-title">Contacte</h2>
-            
-            <div class="contact-info">
-                <div class="contact-item">
-                    <div class="contact-label">Telèfon</div>
-                    <div class="contact-value">
-                        <a href="tel:+34658237140">658 23 71 40</a>
-                    </div>
-                </div>
-                
-                <div class="contact-item">
-                    <div class="contact-label">Email</div>
-                    <div class="contact-value">
-                        <a href="mailto:soclanoor@gmail.com">soclanoor@gmail.com</a>
-                    </div>
-                </div>
-                
-                <div class="contact-item">
-                    <div class="contact-label">Xarxes Socials</div>
-                    <div class="contact-value">@noordenoor_</div>
-                </div>
-            </div>
+<div class="win" id="win" hidden role="dialog" aria-labelledby="wintitle" style="position: absolute; left: 50%; top: 40px; width: 600px; margin-left: -300px; background: #c0c0c0; padding: 3px; box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, inset -2px -2px #808080, inset 2px 2px #ffffff, 4px 4px 0 rgba(0,0,0,0.35); z-index: 5">
+<div style="display: flex; align-items: center; gap: 6px; padding: 3px 3px 3px 6px; background: linear-gradient(90deg, #000080, #1084d0); color: #ffffff; font: 700 12px Tahoma, Verdana, sans-serif">
+<span id="wintitle" style="flex: 1"></span>
+<button type="button" data-close aria-label="Tanca" style="width: 18px; height: 16px; padding: 0; border: 0; background: #c0c0c0; color: #000000; font: 700 12px/14px Tahoma, sans-serif; cursor: pointer; box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #ffffff, inset -2px -2px #808080">×</button>
+</div>
+<div class="wb" style="margin: 4px 2px 2px; background: #f8f6ec; max-height: 640px; overflow-y: auto; padding: 24px 26px 26px; box-shadow: inset 1px 1px #808080, inset -1px -1px #dfdfdf">
 
-            <div class="social-links">
-                <a href="https://instagram.com/noordenoor_" target="_blank">Instagram</a>
-                <a href="https://linkedin.com/in/noordenoor" target="_blank">LinkedIn</a>
-            </div>
-        </div>
-    </div>
+<section data-win="qui" hidden>
+<h2>Qui soc?</h2>
+<p>Sóc la Noor, docent, facilitadora i gestora de projectes creatius, culturals i formatius.</p>
+<p>Al llarg de la meva trajectòria he treballat en àmbits diversos vinculats a la formació, la comunicació, la gestió de projectes, l'experiència de client i la coordinació d'equips, desenvolupant una mirada transversal que connecta creativitat, estratègia i persones.</p>
+<p>He treballat tant en entorns empresarials internacionals com en projectes culturals, socials i comunitaris.</p>
+<h3>m'interessen</h3>
+<ul><li>les metodologies creatives</li><li>l'aprenentatge experiencial</li><li>la facilitació de processos</li><li>la cultura de proximitat</li><li>la comunicació humana</li><li>l'emprenedoria amb impacte social</li></ul>
+<p>Actualment combino aquesta experiència amb el desenvolupament de projectes educatius, culturals i creatius, dissenyant tallers, formacions i experiències participatives per a escoles, equips, entitats i comunitats.</p>
+</section>
 
-    <footer>
-        <p>&copy; 2026 Noor. Tots els drets reservats.</p>
-    </footer>
+<section data-win="que" hidden>
+<h2>Què faig?</h2>
+<img src="img/formacio.jpg" alt="La Noor escrivint en una pissarra blanca durant una formació" style="display: block; width: 100%; height: 260px; object-fit: cover; margin-bottom: 8px">
+<h3>formació i docència</h3>
+<p>Dissenyo i facilito formacions adaptades a diferents contextos, combinant creativitat, participació i eines pràctiques. Per a escoles, entitats, equips, institucions i projectes culturals.</p>
+<h3>facilitació i acompanyament</h3>
+<p>Acompanyo processos, equips i projectes des d'una mirada creativa, humana i participativa: facilitació de grups, sessions participatives, processos creatius, activació d'equips i metodologies col·laboratives.</p>
+<h3>projectes culturals, creatius i comunitat</h3>
+<p>Impulso projectes culturals i comunitaris vinculats a la creativitat, la participació i el territori: tallers creatius tèxtils i d'arts plàstiques, dinamització artística i esdeveniments culturals.</p>
+<h3>comunicació i univers visual</h3>
+<p>Comunicació, marca, storytelling, il·lustració i contingut. Il·lustro idees normalment de caire comunitari o costumista: m'agrada parlar de la societat i del barri, així com de la vida mundana i senzilla.</p>
+</section>
+
+<section data-win="proj" hidden>
+<h2>Projectes</h2>
+<h3>fundadora de l'espai Tallerets</h3>
+<img src="img/mitja.jpg" alt="Mans fent mitja amb llana marró" style="display: block; width: 100%; height: 240px; object-fit: cover; margin-bottom: 12px">
+<p>Creació i coordinació d'un espai creatiu i associatiu dedicat als tallers, la cultura de proximitat i la comunitat. Tallers des de tèxtils (costura, brodat, tapís) fins a arts plàstiques (dibuix, estampació, collage), tallers comunitaris per apropar la creativitat i el català al barri, i projectes d'economia social i solidària amb altres entitats del barri.</p>
+<p><a href="https://tallerets.com">tallerets.com</a></p>
+<h3>team buildings i tallers per a equips</h3>
+<p>Disseny i facilitació d'experiències creatives orientades a fomentar la cohesió, la comunicació i el benestar dins dels equips, amb metodologies participatives i processos manuals i creatius.</p>
+<h3>han treballat amb mi</h3>
+<p>Asperger.cat · Abacus · Consorci per a la Normalització Lingüística · Ajuntament del Prat de Llobregat · FAS-B · Eurowag · Qonto</p>
+</section>
+
+<section data-win="foto" hidden>
+<img src="img/retrat.jpg" alt="Retrat en blanc i negre de la Noor amb davantal, treballant" style="display: block; width: 100%; height: auto">
+</section>
+
+<section data-win="fotos" hidden>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px">
+<img src="img/retrat.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/foto-02.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/foto-03.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/foto-04.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/foto-05.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/mitja.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/foto-07.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/formacio.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/foto-09.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/foto-10.jpg" alt="Foto de tallers i formacions" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+</div>
+</section>
+
+<section data-win="paint" hidden>
+<div style="margin: -24px -26px -26px; background: #c0c0c0; padding: 4px; font: 11px Tahoma, Verdana, sans-serif; color: #000000">
+<div style="display: flex; gap: 2px; padding: 2px 2px 4px">
+<button type="button" id="paintnew" style="padding: 2px 8px; border: 0; background: #c0c0c0; font: 11px Tahoma, Verdana, sans-serif; color: #000000; box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #ffffff, inset -2px -2px #808080">Nou</button>
+</div>
+<div style="display: flex; gap: 4px">
+<div style="display: grid; grid-template-columns: repeat(2, 28px); gap: 2px; align-content: start">
+<button type="button" data-tool="pencil" aria-label="Llapis" title="Llapis" style="width: 28px; height: 28px; padding: 0; border: 0; background: #c0c0c0; box-shadow: var(--up)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14l1-4 8-8 3 3-8 8z" fill="#f2c14e" stroke="#000"></path><path d="M2 14l1-4 3 3z" fill="#333"></path></svg></button>
+<button type="button" data-tool="brush" aria-label="Pinzell" title="Pinzell" style="width: 28px; height: 28px; padding: 0; border: 0; background: #c0c0c0; box-shadow: var(--up)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 7l5-5 1 1-5 5z" fill="#8a5a2b" stroke="#000"></path><path d="M2 14c0-3 2-5 4-5l2 2c0 2-2 4-6 3z" fill="#000080" stroke="#000"></path></svg></button>
+<button type="button" data-tool="marker" aria-label="Retolador gruixut" title="Retolador gruixut" style="width: 28px; height: 28px; padding: 0; border: 0; background: #c0c0c0; box-shadow: var(--up)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5" fill="#000"></circle></svg></button>
+<button type="button" data-tool="eraser" aria-label="Goma" title="Goma" style="width: 28px; height: 28px; padding: 0; border: 0; background: #c0c0c0; box-shadow: var(--up)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 11l6-6 5 5-3 3H5z" fill="#f4a0b0" stroke="#000"></path><path d="M5 8l5 5" stroke="#000"></path></svg></button>
+</div>
+<div style="flex: 1; background: #808080; padding: 4px; box-shadow: inset 1px 1px #404040, inset -1px -1px #ffffff">
+<canvas id="paint" width="1000" height="660" aria-label="Llenç blanc per dibuixar" style="display: block; width: 100%; aspect-ratio: 50 / 33; background: #ffffff; touch-action: none"></canvas>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 6px; padding: 6px 2px 2px">
+<span id="curcolor" style="width: 26px; height: 26px; background: #000000; box-shadow: inset 1px 1px #404040, inset -1px -1px #ffffff, 0 0 0 1px #808080"></span>
+<div id="palette" style="display: grid; grid-template-columns: repeat(8, 15px); gap: 1px">
+</div>
+</div>
+</div>
+</section>
+
+<section data-win="il" hidden>
+<h2>Il·lustracions</h2>
+<p>Il·lustro idees de caire comunitari i costumista: el barri, la cuina, les coses senzilles de cada dia.</p>
+<img src="img/il-cuina.jpg" alt="Dibuix a línia d'una cuina amb pica, cafetera italiana, tassa i pa sobre unes estovalles de quadres" style="display: block; width: 100%; height: auto; margin: 14px 0 6px">
+<p style="font-size: 13px; color: #6b5a48">Làmina per pintar · Mail Club</p>
+<img src="img/il-recepta.jpg" alt="Recepta il·lustrada «Cafè i retalls» amb llista d'ingredients i un tapís de quadres vermells amb objectes d'esmorzar" style="display: block; width: 100%; height: auto; margin: 14px 0 6px">
+<p style="font-size: 13px; color: #6b5a48">Recepta n.º 3 «Cafè i retalls» · Mail Club</p>
+<p>[MÉS IL·LUSTRACIONS]</p>
+</section>
+
+<section data-win="mail" hidden>
+<h2>Mail Club</h2>
+<img src="img/mailclub-2.jpg" alt="Sobre de roba de quadres amb la carta, la recepta il·lustrada, el kit de feltre i la làmina per pintar" style="display: block; width: 100%; height: 320px; object-fit: cover; margin-bottom: 14px">
+<p>El club postal de Tallerets: cada mes t'arriba a casa una carta amb un tema i tot el necessari per crear.</p>
+<h3>què hi ha dins</h3>
+<ul><li>una carta escrita per nosaltres</li><li>una recepta il·lustrada amb els «ingredients»</li><li>un kit de materials per fer el projecte</li><li>una làmina dibuixada a mà per pintar</li><li>un sobre estampat amb segells fets a mà</li></ul>
+<p>Aquest mes, l'esmorzar: un mini tapís de feltre per penjar a la porta de la cuina.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 16px 0">
+<img src="img/mailclub-1.jpg" alt="Contingut del Mail Club estes: làmina, recepta, carta, kit de feltre i sobre" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<img src="img/mailclub-3.jpg" alt="El sobre de roba obert amb tot el contingut" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+</div>
+<p><a href="[ENLLAÇ PER APUNTAR-SE]">Apunta't al Mail Club</a></p>
+</section>
+
+<section data-win="cont" hidden>
+<div style="font-family: 'Courier New', Courier, monospace; font-size: 14px; line-height: 1.7; color: #000000">
+<p>Estic preparada per teixir idees amb tu.</p>
+<p>Telèfon: 658 23 71 40<br>Email: <a href="mailto:soclanoor@gmail.com">soclanoor@gmail.com</a><br>Instagram: <a href="https://instagram.com/noordenoor_">@noordenoor_</a><br>LinkedIn: <a href="[ENLLAÇ LINKEDIN]">[ENLLAÇ LINKEDIN]</a></p>
+</div>
+</section>
+
+</div>
+</div>
+
+<div id="menu" hidden role="menu" aria-label="Menú Inici" style="position: absolute; left: 2px; bottom: 30px; display: flex; background: #c0c0c0; padding: 3px; box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, inset -2px -2px #808080, inset 2px 2px #ffffff; z-index: 20">
+<div style="width: 24px; background: linear-gradient(0deg, #000080, #1084d0); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px"><span style="writing-mode: vertical-rl; transform: rotate(180deg); color: #ffffff; font: 700 16px Tahoma, Verdana, sans-serif; letter-spacing: 0.02em">noor<span style="font-weight: 400">.cat</span></span></div>
+<div style="display: flex; flex-direction: column; min-width: 190px; padding: 2px 0">
+<button class="mi" type="button" data-open="qui"><img src="img/icona-quisoc.png" alt="" width="32" height="32">qui soc</button>
+<button class="mi" type="button" data-open="que"><img src="img/icona-quefaig.png" alt="" width="32" height="32">què faig</button>
+<button class="mi" type="button" data-open="proj"><img src="img/icona-projectes.png" alt="" width="32" height="32">projectes</button>
+<button class="mi" type="button" data-open="il"><img src="img/icona-illustracions.png" alt="" width="32" height="32">il·lustracions</button>
+<button class="mi" type="button" data-open="fotos"><img src="img/icona-fotos.png" alt="" width="32" height="32">fotos</button>
+<button class="mi" type="button" data-open="mail"><img src="img/icona-mailclub.png" alt="" width="32" height="32">mail club</button>
+<button class="mi" type="button" data-open="paint"><img src="img/icona-dibuix.png" alt="" width="32" height="32">dibuixa aquí</button>
+<div style="height: 0; margin: 3px 2px; border-top: 1px solid #808080; border-bottom: 1px solid #ffffff"></div>
+<a class="mi" href="https://www.tallerets.com/botiga"><img src="img/icona-botiga.png" alt="" width="32" height="32">botiga</a>
+<a class="mi" href="https://tallerets.com"><img src="img/icona-tallerets.png" alt="" width="32" height="32">tallerets</a>
+<button class="mi" type="button" data-open="cont"><img src="img/icona-contacte.png" alt="" width="32" height="32">contacte</button>
+</div>
+</div>
+
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 30px; display: flex; align-items: center; gap: 4px; padding: 2px; background: #c0c0c0; box-shadow: inset 0 1px #dfdfdf, inset 0 2px #ffffff; z-index: 15; font: 12px Tahoma, Verdana, sans-serif; color: #000000">
+<button type="button" id="start" aria-label="Inici" aria-expanded="false" aria-controls="menu" style="display: flex; align-items: center; gap: 5px; height: 24px; padding: 0 8px 0 4px; border: 0; background: #c0c0c0; font: 700 12px Tahoma, Verdana, sans-serif; color: #000000; box-shadow: var(--up)"><svg width="16" height="16" viewBox="0 0 4 4" shape-rendering="crispEdges" aria-hidden="true"><rect width="4" height="4" fill="#ffffff"></rect><rect x="0" y="0" width="1" height="4" fill="#e8a0a0"></rect><rect x="2" y="0" width="1" height="4" fill="#e8a0a0"></rect><rect x="0" y="0" width="4" height="1" fill="#e8a0a0"></rect><rect x="0" y="2" width="4" height="1" fill="#e8a0a0"></rect><rect x="0" y="0" width="1" height="1" fill="#c81e1e"></rect><rect x="2" y="0" width="1" height="1" fill="#c81e1e"></rect><rect x="0" y="2" width="1" height="1" fill="#c81e1e"></rect><rect x="2" y="2" width="1" height="1" fill="#c81e1e"></rect></svg>Inici</button>
+<div style="width: 2px; height: 22px; box-shadow: inset 1px 0 #808080, inset -1px 0 #ffffff"></div>
+<button id="taskbtn" hidden type="button" data-close style="height: 24px; min-width: 150px; max-width: 200px; padding: 0 8px; border: 0; text-align: left; background: #c0c0c0; font: 700 12px Tahoma, Verdana, sans-serif; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: inset 1px 1px #0a0a0a, inset -1px -1px #ffffff, inset 2px 2px #808080"></button>
+<div style="flex: 1"></div>
+<div style="height: 22px; display: flex; align-items: center; padding: 0 10px; box-shadow: inset 1px 1px #808080, inset -1px -1px #ffffff"><span id="clock"></span></div>
+</div>
+
+</div>
+<script>
+(function () {
+  var titles = { qui: 'qui soc', que: 'què faig', proj: 'projectes', foto: 'noor.jpg - Visor d’imatges', cont: 'contacte.txt - Bloc de notes', fotos: 'fotos', paint: 'sense títol - Dibuix', mail: 'mail club', il: 'il·lustracions' };
+  var win = document.getElementById('win'), wt = document.getElementById('wintitle'), tb = document.getElementById('taskbtn');
+  var menu = document.getElementById('menu'), start = document.getElementById('start');
+  function setMenu(open) {
+    menu.hidden = !open; start.setAttribute('aria-expanded', open ? 'true' : 'false');
+    start.style.boxShadow = open ? 'var(--down)' : 'var(--up)';
+  }
+  function openWin(id) {
+    document.querySelectorAll('[data-win]').forEach(function (s) { s.hidden = s.getAttribute('data-win') !== id; });
+    wt.textContent = titles[id] || id; tb.textContent = titles[id] || id;
+    win.hidden = false; tb.hidden = false; setMenu(false);
+    var body = win.querySelector('.wb'); if (body) body.scrollTop = 0;
+  }
+  function closeWin() { win.hidden = true; tb.hidden = true; }
+  document.querySelectorAll('[data-open]').forEach(function (b) {
+    b.addEventListener('click', function () { openWin(b.getAttribute('data-open')); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', closeWin); });
+  start.addEventListener('click', function (e) { e.stopPropagation(); setMenu(menu.hidden); });
+  document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setMenu(false); closeWin(); } });
+
+  var clock = document.getElementById('clock');
+  function tick() { var d = new Date(); clock.textContent = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
+  tick(); setInterval(tick, 20000);
+
+  // Dibuix
+  var c = document.getElementById('paint'), ctx = c.getContext('2d');
+  var tool = 'pencil', color = '#000000', sizes = { pencil: 2, brush: 7, marker: 16, eraser: 24 };
+  var toolBtns = document.querySelectorAll('[data-tool]');
+  function setTool(t) { tool = t; toolBtns.forEach(function (b) { b.style.boxShadow = b.getAttribute('data-tool') === t ? 'var(--down)' : 'var(--up)'; }); }
+  toolBtns.forEach(function (b) { b.addEventListener('click', function () { setTool(b.getAttribute('data-tool')); }); });
+  setTool('pencil');
+  var hexes = ['#000000', '#808080', '#800000', '#808000', '#008000', '#008080', '#000080', '#800080', '#ffffff', '#c0c0c0', '#ff0000', '#ffff00', '#00ff00', '#00ffff', '#0000ff', '#ff00ff'];
+  var pal = document.getElementById('palette'), cur = document.getElementById('curcolor');
+  hexes.forEach(function (h) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('aria-label', 'Color ' + h);
+    b.style.cssText = 'width:15px;height:15px;padding:0;border:0;background:' + h + ';box-shadow:inset 1px 1px #404040, inset -1px -1px #ffffff';
+    b.addEventListener('click', function () { color = h; cur.style.background = h; if (tool === 'eraser') setTool('pencil'); });
+    pal.appendChild(b);
+  });
+  var drawing = false, last = null;
+  function pt(e) { var r = c.getBoundingClientRect(); return [(e.clientX - r.left) * c.width / r.width, (e.clientY - r.top) * c.height / r.height]; }
+  c.addEventListener('pointerdown', function (e) { drawing = true; last = pt(e); try { c.setPointerCapture(e.pointerId); } catch (err) {} });
+  c.addEventListener('pointermove', function (e) {
+    if (!drawing) return; var p = pt(e);
+    ctx.strokeStyle = tool === 'eraser' ? '#ffffff' : color; ctx.lineWidth = sizes[tool]; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.beginPath(); ctx.moveTo(last[0], last[1]); ctx.lineTo(p[0], p[1]); ctx.stroke(); last = p;
+  });
+  ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (ev) { c.addEventListener(ev, function () { drawing = false; }); });
+  document.getElementById('paintnew').addEventListener('click', function () { ctx.clearRect(0, 0, c.width, c.height); });
+})();
+
+</script>
 </body>
 </html>
