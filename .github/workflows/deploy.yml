@@ -1,0 +1,28 @@
+name: Publicar noor.cat a cdmon
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # noor.cat és un "multidomini" del hosting de tallerets.com a cdmon
+      # i mostra el contingut de la carpeta web/noorcat/.
+      - name: Pujar per FTP a cdmon
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./
+          server-dir: ./web/noorcat/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
