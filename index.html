@@ -29,12 +29,15 @@ a{color:#0a3480}a:hover{color:#5a3a1c}
 .wb p{margin:0 0 12px}
 .wb ul{margin:0 0 12px;padding-left:18px}
 @media (max-width:600px){
-.icons{display:grid!important;inset:auto!important;grid-template-columns:repeat(3,92px);gap:8px;left:8px!important;top:12px!important}
-.ic{position:static!important}
+.spacer{min-height:100vh!important;min-height:100dvh!important}
+.icons{inset:0!important}
+.ic{left:var(--mx)!important;top:var(--my)!important;width:76px}
+.ic img{width:52px;height:52px}
 .deco{display:none!important}
-.win{margin-left:0!important;left:8px!important;right:8px!important;width:auto!important;top:220px!important}
-}
-</style>
+.deco.strip{display:block!important;height:auto!important;width:78vw!important;right:-6vw!important;top:auto!important;bottom:22px!important}
+.win{margin-left:0!important;left:6px!important;right:6px!important;width:auto!important;top:8px!important}
+.win .wb{max-height:calc(100dvh - 90px)!important}
+}</style>
 <style>
 :root{--up:inset -1px -1px #0a0a0a, inset 1px 1px #ffffff, inset -2px -2px #808080;--down:inset 1px 1px #0a0a0a, inset -1px -1px #ffffff, inset 2px 2px #808080}
 .ilt{padding:0;border:0;background:#fff;aspect-ratio:3/4;overflow:hidden;box-shadow:inset 1px 1px #808080,inset -1px -1px #dfdfdf}
@@ -49,22 +52,22 @@ a{color:#0a3480}a:hover{color:#5a3a1c}
 <div class="nc" style="position: relative; width: 100%; min-height: 100vh; overflow: hidden; background: #ffffff; color: #2a1c0e; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 15px; line-height: 1.5">
 
 <div class="bg" aria-hidden="true"></div>
-<div style="position: relative; min-height: 900px"></div>
+<div class="spacer" style="position: relative; min-height: 900px"></div>
 
 
-<img class="deco" src="img/fotomaton.webp" alt="Tira de fotomaton en blanc i negre de la Noor somrient amb ulleres" style="position: absolute; right: 0; top: 0; height: 100%; width: auto; pointer-events: none; filter: drop-shadow(4px 6px 8px rgba(0,0,0,0.35))">
+<img class="deco strip" src="img/fotomaton.webp" alt="Tira de fotomaton en blanc i negre de la Noor somrient amb ulleres" style="position: absolute; right: 0; top: 0; height: 100%; width: auto; pointer-events: none; filter: drop-shadow(4px 6px 8px rgba(0,0,0,0.35))">
 
 <div class="icons" style="position: absolute; inset: 0">
-<button class="ic" type="button" data-open="qui" style="left: 317px; top: 108px; position: absolute"><img src="img/icona-quisoc.png" alt="" width="64" height="64"><span class="lb">qui soc</span></button>
-<button class="ic" type="button" data-open="que" style="left: 22%; top: 36%"><img src="img/icona-quefaig.png" alt="" width="64" height="64"><span class="lb">què faig</span></button>
-<button class="ic" type="button" data-open="proj" style="left: 47%; top: 12%"><img src="img/icona-projectes.png" alt="" width="64" height="64"><span class="lb">projectes</span></button>
-<a class="ic" href="https://tallerets.com" style="left: 564px; top: 161px; position: absolute"><img src="img/icona-tallerets.png" alt="" width="64" height="64"><span class="lb">tallerets</span></a>
-<button class="ic" type="button" data-open="cont" style="left: 608px; top: 470px; position: absolute"><img src="img/icona-contacte.png" alt="" width="64" height="64"><span class="lb">contacte</span></button>
-<button class="ic" type="button" data-open="fotos" style="left: 451px; top: 236px; position: absolute"><img src="img/icona-fotos.png" alt="" width="64" height="64"><span class="lb">fotos</span></button>
-<button class="ic" type="button" data-open="paint" style="left: 472px; top: 413px; position: absolute"><img src="img/icona-dibuix.png" alt="" width="64" height="64"><span class="lb">dibuixa aquí</span></button>
-<button class="ic" type="button" data-open="mail" style="left: 674px; top: 253px; position: absolute"><img src="img/icona-mailclub.png" alt="" width="64" height="64"><span class="lb">mail club</span></button>
-<a class="ic" href="https://www.tallerets.com/botiga" style="left: 220px; top: 520px; position: absolute"><img src="img/icona-botiga.png" alt="" width="64" height="64"><span class="lb">botiga</span></a>
-<button class="ic" type="button" data-open="il" style="left: 120px; top: 400px; position: absolute"><img src="img/icona-illustracions.png" alt="" width="64" height="64"><span class="lb">il·lustracions</span></button>
+<button class="ic" type="button" data-open="qui" style="--mx: 5%; --my: 28px; left: 317px; top: 108px; position: absolute"><img src="img/icona-quisoc.png" alt="" width="64" height="64"><span class="lb">qui soc</span></button>
+<button class="ic" type="button" data-open="que" style="--mx: 27%; --my: 112px; left: 22%; top: 36%"><img src="img/icona-quefaig.png" alt="" width="64" height="64"><span class="lb">què faig</span></button>
+<button class="ic" type="button" data-open="proj" style="--mx: 52%; --my: 14px; left: 47%; top: 12%"><img src="img/icona-projectes.png" alt="" width="64" height="64"><span class="lb">projectes</span></button>
+<a class="ic" href="https://tallerets.com" style="--mx: 74%; --my: 96px; left: 564px; top: 161px; position: absolute"><img src="img/icona-tallerets.png" alt="" width="64" height="64"><span class="lb">tallerets</span></a>
+<button class="ic" type="button" data-open="cont" style="--mx: 71%; --my: 276px; left: 608px; top: 470px; position: absolute"><img src="img/icona-contacte.png" alt="" width="64" height="64"><span class="lb">contacte</span></button>
+<button class="ic" type="button" data-open="fotos" style="--mx: 3%; --my: 200px; left: 451px; top: 236px; position: absolute"><img src="img/icona-fotos.png" alt="" width="64" height="64"><span class="lb">fotos</span></button>
+<button class="ic" type="button" data-open="paint" style="--mx: 2%; --my: 384px; left: 472px; top: 413px; position: absolute"><img src="img/icona-dibuix.png" alt="" width="64" height="64"><span class="lb">dibuixa aquí</span></button>
+<button class="ic" type="button" data-open="mail" style="--mx: 53%; --my: 186px; left: 674px; top: 253px; position: absolute"><img src="img/icona-mailclub.png" alt="" width="64" height="64"><span class="lb">mail club</span></button>
+<a class="ic" href="https://www.tallerets.com/botiga" style="--mx: 40%; --my: 372px; left: 220px; top: 520px; position: absolute"><img src="img/icona-botiga.png" alt="" width="64" height="64"><span class="lb">botiga</span></a>
+<button class="ic" type="button" data-open="il" style="--mx: 24%; --my: 286px; left: 120px; top: 400px; position: absolute"><img src="img/icona-illustracions.png" alt="" width="64" height="64"><span class="lb">il·lustracions</span></button>
 </div>
 
 <div class="win" id="win" hidden role="dialog" aria-labelledby="wintitle" style="position: absolute; left: 50%; top: 40px; width: 600px; margin-left: -300px; background: #c0c0c0; padding: 3px; box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, inset -2px -2px #808080, inset 2px 2px #ffffff, 4px 4px 0 rgba(0,0,0,0.35); z-index: 5">
