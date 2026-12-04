@@ -37,6 +37,11 @@ a{color:#0a3480}a:hover{color:#5a3a1c}
 </style>
 <style>
 :root{--up:inset -1px -1px #0a0a0a, inset 1px 1px #ffffff, inset -2px -2px #808080;--down:inset 1px 1px #0a0a0a, inset -1px -1px #ffffff, inset 2px 2px #808080}
+.ilt{padding:0;border:0;background:#fff;aspect-ratio:3/4;overflow:hidden;box-shadow:inset 1px 1px #808080,inset -1px -1px #dfdfdf}
+.ilt img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s}
+.ilt:hover img,.ilt:focus-visible img{transform:scale(1.05)}
+.w98{padding:2px 10px;border:0;background:#c0c0c0;font:11px Tahoma,Verdana,sans-serif;color:#000;box-shadow:var(--up)}
+.w98:active{box-shadow:var(--down)}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -150,11 +155,32 @@ a{color:#0a3480}a:hover{color:#5a3a1c}
 <section data-win="il" hidden>
 <h2>Il·lustracions</h2>
 <p>Il·lustro idees de caire comunitari i costumista: el barri, la cuina, les coses senzilles de cada dia.</p>
-<img src="img/il-cuina.jpg" alt="Dibuix a línia d'una cuina amb pica, cafetera italiana, tassa i pa sobre unes estovalles de quadres" style="display: block; width: 100%; height: auto; margin: 14px 0 6px">
-<p style="font-size: 13px; color: #6b5a48">Làmina per pintar · Mail Club</p>
-<img src="img/il-recepta.jpg" alt="Recepta il·lustrada «Cafè i retalls» amb llista d'ingredients i un tapís de quadres vermells amb objectes d'esmorzar" style="display: block; width: 100%; height: auto; margin: 14px 0 6px">
-<p style="font-size: 13px; color: #6b5a48">Recepta n.º 3 «Cafè i retalls» · Mail Club</p>
-<p>[MÉS IL·LUSTRACIONS]</p>
+<div id="ilgrid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 14px">
+<button type="button" class="ilt" data-il="0" aria-label="Veure en gran: Estris · làmina per pintar"><img src="img/il/il-01-mini.jpg" alt="Làmina per pintar: estris de dibuix (cúter, pintura, llapis, regle, cinta, pinzell, cola i tisores)" loading="lazy"></button>
+<button type="button" class="ilt" data-il="1" aria-label="Veure en gran: La caseta"><img src="img/il/il-02-mini.jpg" alt="Casa rosa amb teulada de teules, envoltada de tulipes, estrelles i núvols" loading="lazy"></button>
+<button type="button" class="ilt" data-il="2" aria-label="Veure en gran: Kit de cuina"><img src="img/il/il-03-mini.jpg" alt="Verdures i estris de cuina dibuixats com un kit de peces per muntar: cebes tendres, ganivet, tomàquets, all, salser i setrill" loading="lazy"></button>
+<button type="button" class="ilt" data-il="3" aria-label="Veure en gran: Kit de vermut · 6/20"><img src="img/il/il-04-mini.jpg" alt="Vermut com un kit de peces per muntar: sifó, ampolla, gots, olives i patates" loading="lazy"></button>
+<button type="button" class="ilt" data-il="4" aria-label="Veure en gran: He fet algo amb les mans"><img src="img/il/il-05-mini.jpg" alt="«He fet algo amb les mans», lletres sobre fons blau amb dues mans i estrelles" loading="lazy"></button>
+<button type="button" class="ilt" data-il="5" aria-label="Veure en gran: Maduixes · llapis de colors"><img src="img/il/il-06-mini.jpg" alt="Dibuix a llapis de colors de quatre maduixes sobre fons blau, amb la mà de la Noor sostenint llapis" loading="lazy"></button>
+<button type="button" class="ilt" data-il="6" aria-label="Veure en gran: Calendari · desembre"><img src="img/il/il-07-mini.jpg" alt="Calendari de desembre: «Parar taula per a molts»" loading="lazy"></button>
+<button type="button" class="ilt" data-il="7" aria-label="Veure en gran: Calendari · novembre"><img src="img/il/il-08-mini.jpg" alt="Calendari de novembre: «El caliu d'una llar de foc»" loading="lazy"></button>
+<button type="button" class="ilt" data-il="8" aria-label="Veure en gran: Calendari · octubre"><img src="img/il/il-09-mini.jpg" alt="Calendari d'octubre: «L'olor de castanyes»" loading="lazy"></button>
+<button type="button" class="ilt" data-il="9" aria-label="Veure en gran: Calendari · març"><img src="img/il/il-10-mini.jpg" alt="Calendari de març: «Un cafè al (mini) balcó»" loading="lazy"></button>
+<button type="button" class="ilt" data-il="10" aria-label="Veure en gran: Cartell · taller de ceràmica"><img src="img/il/il-11-mini.jpg" alt="Cartell del taller de ceràmica de Tallerets, amb una tassa blava i estrelles" loading="lazy"></button>
+<button type="button" class="ilt" data-il="11" aria-label="Veure en gran: Postal · pa amb tomàquet"><img src="img/il/il-12-mini.jpg" alt="Postal de pa amb tomàquet com un kit de peces: ganivet, pa, tomàquet, salser i setrill" loading="lazy"></button>
+<button type="button" class="ilt" data-il="12" aria-label="Veure en gran: Taula compartida · sobre tela"><img src="img/il/il-13-mini.jpg" alt="Quadre sobre tela d'una taula vista des de dalt amb plats, gots i mans compartint un àpat" loading="lazy"></button>
+<button type="button" class="ilt" data-il="13" aria-label="Veure en gran: Bon vi, bon pa"><img src="img/il/il-14-mini.jpg" alt="«Bon vi, bon pa, bona brasa, senyal de bona casa», amb pa, all i porró sobre estovalles de quadres" loading="lazy"></button>
+<button type="button" class="ilt" data-il="14" aria-label="Veure en gran: Cartell · Festa Major de Sants"><img src="img/il/il-15-mini.jpg" alt="Cartell de Tallerets per a la Festa Major de Sants amb gegants, trompeta i horaris de tallers" loading="lazy"></button>
+</div>
+<div id="ilview" hidden>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 8px; font: 11px Tahoma, Verdana, sans-serif">
+<button type="button" id="ilback" class="w98">← Totes</button>
+<span id="ilnum" style="color: #6b5a48"></span>
+<span style="display: flex; gap: 4px"><button type="button" id="ilprev" class="w98" aria-label="Anterior">‹</button><button type="button" id="ilnext" class="w98" aria-label="Següent">›</button></span>
+</div>
+<img id="ilbig" src="" alt="" style="display: block; width: 100%; height: auto; max-height: 520px; object-fit: contain; background: #ffffff">
+<p id="ilcap" style="font-size: 13px; color: #6b5a48; margin-top: 8px"></p>
+</div>
 </section>
 
 <section data-win="mail" hidden>
@@ -261,6 +287,23 @@ a{color:#0a3480}a:hover{color:#5a3a1c}
   });
   ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (ev) { c.addEventListener(ev, function () { drawing = false; }); });
   document.getElementById('paintnew').addEventListener('click', function () { ctx.clearRect(0, 0, c.width, c.height); });
+
+  // Il·lustracions
+  var IL = [["img/il/il-01.jpg", "Làmina per pintar: estris de dibuix (cúter, pintura, llapis, regle, cinta, pinzell, cola i tisores)", "Estris · làmina per pintar"], ["img/il/il-02.jpg", "Casa rosa amb teulada de teules, envoltada de tulipes, estrelles i núvols", "La caseta"], ["img/il/il-03.jpg", "Verdures i estris de cuina dibuixats com un kit de peces per muntar: cebes tendres, ganivet, tomàquets, all, salser i setrill", "Kit de cuina"], ["img/il/il-04.jpg", "Vermut com un kit de peces per muntar: sifó, ampolla, gots, olives i patates", "Kit de vermut · 6/20"], ["img/il/il-05.jpg", "«He fet algo amb les mans», lletres sobre fons blau amb dues mans i estrelles", "He fet algo amb les mans"], ["img/il/il-06.jpg", "Dibuix a llapis de colors de quatre maduixes sobre fons blau, amb la mà de la Noor sostenint llapis", "Maduixes · llapis de colors"], ["img/il/il-07.jpg", "Calendari de desembre: «Parar taula per a molts»", "Calendari · desembre"], ["img/il/il-08.jpg", "Calendari de novembre: «El caliu d'una llar de foc»", "Calendari · novembre"], ["img/il/il-09.jpg", "Calendari d'octubre: «L'olor de castanyes»", "Calendari · octubre"], ["img/il/il-10.jpg", "Calendari de març: «Un cafè al (mini) balcó»", "Calendari · març"], ["img/il/il-11.jpg", "Cartell del taller de ceràmica de Tallerets, amb una tassa blava i estrelles", "Cartell · taller de ceràmica"], ["img/il/il-12.jpg", "Postal de pa amb tomàquet com un kit de peces: ganivet, pa, tomàquet, salser i setrill", "Postal · pa amb tomàquet"], ["img/il/il-13.jpg", "Quadre sobre tela d'una taula vista des de dalt amb plats, gots i mans compartint un àpat", "Taula compartida · sobre tela"], ["img/il/il-14.jpg", "«Bon vi, bon pa, bona brasa, senyal de bona casa», amb pa, all i porró sobre estovalles de quadres", "Bon vi, bon pa"], ["img/il/il-15.jpg", "Cartell de Tallerets per a la Festa Major de Sants amb gegants, trompeta i horaris de tallers", "Cartell · Festa Major de Sants"]], ilIdx = 0;
+  var ilgrid = document.getElementById('ilgrid'), ilview = document.getElementById('ilview');
+  function showIl(i) {
+    ilIdx = (i + IL.length) % IL.length;
+    var it = IL[ilIdx], big = document.getElementById('ilbig');
+    big.src = it[0]; big.alt = it[1];
+    document.getElementById('ilcap').textContent = it[2];
+    document.getElementById('ilnum').textContent = (ilIdx + 1) + ' / ' + IL.length;
+    ilgrid.hidden = true; ilview.hidden = false;
+  }
+  document.querySelectorAll('[data-il]').forEach(function (b) { b.addEventListener('click', function () { showIl(+b.getAttribute('data-il')); }); });
+  document.getElementById('ilback').addEventListener('click', function () { ilview.hidden = true; ilgrid.hidden = false; });
+  document.getElementById('ilprev').addEventListener('click', function () { showIl(ilIdx - 1); });
+  document.getElementById('ilnext').addEventListener('click', function () { showIl(ilIdx + 1); });
+  document.querySelectorAll('[data-open="il"]').forEach(function (b) { b.addEventListener('click', function () { ilview.hidden = true; ilgrid.hidden = false; }); });
 })();
 
 </script>
